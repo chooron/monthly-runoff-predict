@@ -1,0 +1,1 @@
+python src/train.py --data_path data/yangxian_flow.csv --max_epochs 100 --learning_rate 0.01
